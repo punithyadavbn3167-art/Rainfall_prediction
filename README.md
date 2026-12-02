@@ -158,12 +158,3 @@ streamlit run app.py
 *The dashboard will automatically open in your default browser at `http://localhost:8501`.*
 
 ---
-
-## 9. Viva / Hackathon Demonstration Guide
-
-When presenting to judges:
-1. **Show the Problem**: Open the presentation slide highlighting why general state-level alerts fail for localized urban waterlogging (e.g., Silk Board vs Sadashivanagar).
-2. **Demonstrate Model 1**: Select the preset **"⛈️ Monsoon Depression (High Risk)"** in the sidebar. Point out how the low pressure ($996\text{ hPa}$) and high humidity ($95\%$) trigger the ML regressor to predict heavy rain.
-3. **Demonstrate Model 2 on Map**: Click on **Tab 1: Interactive GIS Inundation Map**. Show how low-elevation valley stations (e.g., Silk Board Junction, Bellandur Lake Catchment) light up as **RED (High Risk)**, whereas higher ridge locations (e.g., Sadashivanagar) remain **GREEN (Low Risk)** under the same storm.
-4. **Show Model Explainability**: Open **Tab 2** to prove the model is evaluated with Precision, Recall, and Confusion Matrix, and demonstrate that `Rainfall_mm` and `Slope_deg` dominate feature importance.
-5. **Show Database Audit Trail**: Open **Tab 3** to show live SQLite logging and click **"Download CSV Log"**.
